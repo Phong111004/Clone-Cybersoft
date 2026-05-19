@@ -1,0 +1,284 @@
+.admin-theater-chains {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.admin-theater-chains .admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #fb4226;
+}
+
+.admin-theater-chains .admin-header h1 {
+  font-size: 2em;
+  margin: 0;
+  color: #fb4226;
+}
+
+.admin-theater-chains .btn-primary {
+  background: #fb4226;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.admin-theater-chains .btn-primary:hover {
+  background: #ff6b35;
+  transform: translateY(-2px);
+}
+
+.admin-theater-chains .admin-error {
+  background: rgba(244, 67, 54, 0.2);
+  border: 1px solid #f44336;
+  color: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.admin-theater-chains .admin-success {
+  background: rgba(76, 175, 80, 0.2);
+  border: 1px solid #4CAF50;
+  color: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.chain-form-container {
+  background: rgba(255, 107, 53, 0.1);
+  border: 1px solid #ff6b35;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.chain-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.chain-form h2 {
+  color: #ff6b35;
+  margin: 0 0 10px 0;
+}
+
+.chain-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.chain-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chain-form .form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.chain-form .form-group label {
+  color: #ff6b35;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+
+.chain-form .form-group input {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid #ff6b35;
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95em;
+}
+
+.chain-form .form-group input:focus {
+  outline: none;
+  border-color: #fb4226;
+  background: rgba(251, 66, 38, 0.1);
+}
+
+.chain-form .logo-preview {
+  margin-top: 10px;
+  border-radius: 5px;
+  background: #fff;
+  padding: 10px;
+  display: inline-block;
+  max-width: 150px;
+}
+
+.chain-form .logo-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.chain-form .form-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.chain-form .btn-save {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  background: #4CAF50;
+  color: white;
+}
+
+.chain-form .btn-save:hover {
+  background: #45a049;
+}
+
+.chain-form .btn-cancel {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  background: #757575;
+  color: white;
+}
+
+.chain-form .btn-cancel:hover {
+  background: #616161;
+}
+
+/* Table */
+.chains-table-container {
+  background: rgba(255, 107, 53, 0.05);
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.chains-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.chains-table thead {
+  background: rgba(251, 66, 38, 0.2);
+}
+
+.chains-table th {
+  padding: 15px;
+  text-align: left;
+  color: #ff6b35;
+  font-weight: bold;
+  border-bottom: 2px solid #fb4226;
+  white-space: nowrap;
+}
+
+.chains-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(255, 107, 53, 0.15);
+  color: #ddd;
+  vertical-align: middle;
+}
+
+.chains-table tr:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.chains-table .chain-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2px;
+}
+
+.chains-table .chain-name {
+  color: #ff6b35;
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.chains-table .actions {
+  display: flex;
+  gap: 8px;
+}
+
+.chains-table .btn-edit,
+.chains-table .btn-delete {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  transition: all 0.3s ease;
+}
+
+.chains-table .btn-edit {
+  background: #2196F3;
+  color: white;
+}
+
+.chains-table .btn-edit:hover {
+  background: #0b7dda;
+}
+
+.chains-table .btn-delete {
+  background: #f44336;
+  color: white;
+}
+
+.chains-table .btn-delete:hover {
+  background: #da190b;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+  font-size: 1.1em;
+}
+
+.empty-state span {
+  font-size: 3em;
+  display: block;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .admin-theater-chains .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .chain-form .form-row {
+    grid-template-columns: 1fr;
+  }
+  .chains-table-container {
+    overflow-x: auto;
+  }
+}

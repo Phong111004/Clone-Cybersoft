@@ -1,0 +1,270 @@
+.admin-showtimes {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.admin-showtimes .admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #fb4226;
+}
+
+.admin-showtimes .admin-header h1 {
+  font-size: 2em;
+  margin: 0;
+  color: #fb4226;
+}
+
+.admin-showtimes .btn-primary {
+  background: #fb4226;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.admin-showtimes .btn-primary:hover {
+  background: #ff6b35;
+  transform: translateY(-2px);
+}
+
+.admin-showtimes .admin-error {
+  background: rgba(244, 67, 54, 0.2);
+  border: 1px solid #f44336;
+  color: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.admin-showtimes .admin-success {
+  background: rgba(76, 175, 80, 0.2);
+  border: 1px solid #4CAF50;
+  color: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.showtime-form-container {
+  background: rgba(255, 107, 53, 0.1);
+  border: 1px solid #ff6b35;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.showtime-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.showtime-form h2 {
+  color: #ff6b35;
+  margin: 0 0 10px 0;
+}
+
+.showtime-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.showtime-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.showtime-form .form-group label {
+  color: #ff6b35;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+
+.showtime-form .form-group input,
+.showtime-form .form-group select {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid #ff6b35;
+  border-radius: 5px;
+  padding: 10px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95em;
+}
+
+.showtime-form .form-group input:focus,
+.showtime-form .form-group select:focus {
+  outline: none;
+  border-color: #fb4226;
+  background: rgba(251, 66, 38, 0.1);
+}
+
+.showtime-form .form-group select option {
+  background: #2d2d2d;
+  color: #fff;
+}
+
+.showtime-form .form-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.showtime-form .btn-save {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  background: #4CAF50;
+  color: white;
+}
+
+.showtime-form .btn-save:hover {
+  background: #45a049;
+}
+
+.showtime-form .btn-cancel {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  background: #757575;
+  color: white;
+}
+
+.showtime-form .btn-cancel:hover {
+  background: #616161;
+}
+
+/* Table */
+.showtimes-table-container {
+  background: rgba(255, 107, 53, 0.05);
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.showtimes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.showtimes-table thead {
+  background: rgba(251, 66, 38, 0.2);
+}
+
+.showtimes-table th {
+  padding: 15px;
+  text-align: left;
+  color: #ff6b35;
+  font-weight: bold;
+  border-bottom: 2px solid #fb4226;
+  white-space: nowrap;
+}
+
+.showtimes-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(255, 107, 53, 0.15);
+  color: #ddd;
+}
+
+.showtimes-table tr:hover {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.showtimes-table .movie-name {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+.showtimes-table .price {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.showtimes-table .date-time {
+  color: #90CAF9;
+}
+
+.showtimes-table .actions {
+  display: flex;
+  gap: 8px;
+}
+
+.showtimes-table .btn-edit,
+.showtimes-table .btn-delete {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  transition: all 0.3s ease;
+}
+
+.showtimes-table .btn-edit {
+  background: #2196F3;
+  color: white;
+}
+
+.showtimes-table .btn-edit:hover {
+  background: #0b7dda;
+}
+
+.showtimes-table .btn-delete {
+  background: #f44336;
+  color: white;
+}
+
+.showtimes-table .btn-delete:hover {
+  background: #da190b;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+  font-size: 1.1em;
+}
+
+.empty-state span {
+  font-size: 3em;
+  display: block;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .admin-showtimes .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .showtime-form .form-row {
+    grid-template-columns: 1fr;
+  }
+  .showtimes-table-container {
+    overflow-x: auto;
+  }
+}

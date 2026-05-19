@@ -1,0 +1,297 @@
+.select-cinema {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.movie-detail {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.movie-poster-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.movie-poster {
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.movie-info h1 {
+  font-size: 2.5em;
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.movie-rating {
+  color: #fb4226;
+  font-size: 1.1em;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.movie-description {
+  color: #666;
+  font-size: 1em;
+  line-height: 1.6;
+  margin: 15px 0;
+  text-align: justify;
+}
+
+.movie-release {
+  color: #999;
+  font-size: 0.95em;
+  margin-top: 20px;
+}
+
+.cinema-selection {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.cinema-selection h2,
+.showtimes-list h2 {
+  font-size: 1.8em;
+  margin: 0 0 25px 0;
+  color: #333;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.cinema-selection h2::after,
+.showtimes-list h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+}
+
+.branch-tabs {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 15px 0;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.branch-tab {
+  padding: 12px 20px;
+  background: #f5f5f5;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  color: #666;
+  white-space: nowrap;
+}
+
+.branch-tab:hover {
+  border-color: #fb4226;
+  background: #fff;
+}
+
+.branch-tab.active {
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+  color: white;
+  border-color: #fb4226;
+}
+
+.branch-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.branch-tab.active .branch-logo {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.branch-info {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  padding: 20px;
+  border-radius: 5px;
+  border-left: 4px solid #fb4226;
+  margin: 20px 0;
+}
+
+.branch-address {
+  margin: 0;
+  color: #333;
+  font-size: 1.05em;
+}
+
+.showtimes-list {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.no-showtimes {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 1.1em;
+  background: #f5f5f5;
+  border-radius: 5px;
+}
+
+.showtimes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.showtime-item {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.showtime-item:hover {
+  border-color: #fb4226;
+  background: white;
+  box-shadow: 0 4px 12px rgba(251, 66, 38, 0.2);
+}
+
+.showtime-time {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.showtime-date {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.showtime-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #00ac4d;
+  margin-bottom: 15px;
+}
+
+.btn-select {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-select:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(251, 66, 38, 0.4);
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 18px;
+  color: #666;
+}
+
+@media (max-width: 1024px) {
+  .movie-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-info h1 {
+    font-size: 1.8em;
+  }
+}
+
+@media (max-width: 768px) {
+  .select-cinema {
+    padding: 20px 10px;
+  }
+
+  .movie-detail,
+  .cinema-selection,
+  .showtimes-list {
+    padding: 20px;
+    margin: 0 auto 20px;
+  }
+
+  .movie-poster {
+    width: 200px;
+    height: 280px;
+  }
+
+  .movie-info h1 {
+    font-size: 1.5em;
+  }
+
+  .branch-tabs {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .branch-tab {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+
+  .showtimes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+  }
+
+  .showtime-item {
+    padding: 15px;
+  }
+
+  .showtime-time {
+    font-size: 20px;
+  }
+
+  .showtime-price {
+    font-size: 15px;
+  }
+}

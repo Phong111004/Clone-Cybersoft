@@ -1,0 +1,302 @@
+.homepage {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.banner-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.banner-section h1 {
+  font-size: 3em;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.search-section {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  align-items: center;
+}
+
+.search-section select,
+.search-section input {
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.search-section select:focus,
+.search-section input:focus {
+  outline: none;
+  border-color: #fb4226;
+  box-shadow: 0 0 5px rgba(251, 66, 38, 0.3);
+}
+
+.btn-search {
+  padding: 12px 30px;
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-search:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(251, 66, 38, 0.4);
+}
+
+.movie-listing {
+  margin-bottom: 40px;
+}
+
+.movie-listing h2,
+.showtimes-section h2 {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.movie-listing h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.movie-poster {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.movie-poster::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.movie-card:hover .movie-poster::before {
+  opacity: 1;
+}
+
+.play-btn {
+  position: relative;
+  z-index: 2;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fb4226;
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  box-shadow: 0 4px 12px rgba(251, 66, 38, 0.3);
+}
+
+.movie-card:hover .play-btn {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.movie-info {
+  padding: 20px;
+}
+
+.rating {
+  color: #fb4226;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.movie-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+  color: #333;
+  line-height: 1.4;
+}
+
+.description {
+  color: #666;
+  font-size: 13px;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.btn-buy {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #fb4226 0%, #ff6b35 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-buy:hover {
+  transform: scale(1.02);
+}
+
+.showtimes-section {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-top: 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.showtimes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.showtime-card {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: all 0.3s;
+}
+
+.showtime-card:hover {
+  border-color: #fb4226;
+  box-shadow: 0 4px 12px rgba(251, 66, 38, 0.2);
+}
+
+.showtime-date,
+.showtime-time,
+.showtime-price {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.showtime-date {
+  color: #999;
+}
+
+.showtime-time {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.showtime-price {
+  color: #00ac4d;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.btn-book {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #fb4226;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-book:hover {
+  background: #ff6b35;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 18px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .banner-section h1 {
+    font-size: 1.8em;
+  }
+
+  .filter-group {
+    grid-template-columns: 1fr;
+  }
+
+  .movies-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .showtimes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}
